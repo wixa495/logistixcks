@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offline Supply Chain — влияние отсутствия интернета</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo"><span>Offline</span>Chain</a>
+    <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html" class="active">Главная</a>
+      <a href="problems.html">Проблемы</a>
+      <a href="solutions.html">Решения</a>
+      <a href="cases.html">Симулятор</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero grid-bg">
+      <div class="hero-content reveal">
+        <p class="eyebrow">Логистика без связи</p>
+        <h1>Что происходит с цепями поставок, когда интернет исчезает?</h1>
+        <p class="hero-text">Отсутствие интернета ломает привычную прозрачность: грузы становятся «невидимыми», склады теряют синхронизацию, а решения принимаются вслепую.</p>
+        <div class="hero-actions">
+          <a href="problems.html" class="btn primary">Исследовать риски</a>
+          <a href="cases.html" class="btn secondary">Запустить симулятор</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit">
+          <span class="node warehouse">Склад</span>
+          <span class="node port">Порт</span>
+          <span class="node truck">Транспорт</span>
+          <span class="node shop">Магазин</span>
+          <div class="signal broken"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Ключевая идея</p>
+        <h2>Интернет — это нервная система современной логистики</h2>
+      </div>
+      <div class="cards three">
+        <article class="card reveal clickable" data-modal="modal-track">
+          <span class="card-icon">📍</span>
+          <h3>Трекинг пропадает</h3>
+          <p>Компании не видят точное местоположение груза и не могут быстро реагировать на задержки.</p>
+        </article>
+        <article class="card reveal clickable" data-modal="modal-stock">
+          <span class="card-icon">📦</span>
+          <h3>Запасы расходятся</h3>
+          <p>Склады и магазины теряют общую картину остатков, появляются дефицит и излишки.</p>
+        </article>
+        <article class="card reveal clickable" data-modal="modal-decisions">
+          <span class="card-icon">🧠</span>
+          <h3>Решения замедляются</h3>
+          <p>Поставщики, диспетчеры и менеджеры начинают работать через звонки, бумагу и ручные отчёты.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="impact section dark-panel reveal">
+      <div>
+        <p class="eyebrow">Цепная реакция</p>
+        <h2>Один сбой связи превращается в каскад проблем</h2>
+        <p>Когда цифровые системы не обмениваются данными, ошибка на одном участке быстро переходит на остальные: закупки, склад, транспорт, продажи и клиентский сервис.</p>
+      </div>
+      <div class="impact-chain">
+        <button class="chain-step active" data-step="0">1. Нет связи</button>
+        <button class="chain-step" data-step="1">2. Нет данных</button>
+        <button class="chain-step" data-step="2">3. Нет прогноза</button>
+        <button class="chain-step" data-step="3">4. Срыв поставки</button>
+        <div id="chainText" class="chain-text">ERP, WMS, TMS и GPS-сервисы перестают синхронизироваться между собой.</div>
+      </div>
+    </section>
+
+    <section class="section stats reveal">
+      <div class="stat"><strong data-count="4">0</strong><span>зоны риска: склад, транспорт, закупки, продажи</span></div>
+      <div class="stat"><strong data-count="24">0</strong><span>часа без связи уже могут разрушить точность планирования</span></div>
+      <div class="stat"><strong data-count="3">0</strong><span>уровня защиты: резерв, автономность, обучение</span></div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal-track"><div class="modal-box"><button class="close">×</button><h3>Почему трекинг важен?</h3><p>Трекинг помогает видеть, где находится груз, кто отвечает за этап и когда ожидать прибытие. Без него компания теряет контроль над маршрутом.</p></div></div>
+  <div class="modal" id="modal-stock"><div class="modal-box"><button class="close">×</button><h3>Почему страдают запасы?</h3><p>Склад может считать, что товар уже отправлен, магазин — что он ещё в пути, а отдел продаж — что он доступен. Возникает хаос в остатках.</p></div></div>
+  <div class="modal" id="modal-decisions"><div class="modal-box"><button class="close">×</button><h3>Почему решения становятся медленнее?</h3><p>Без общей онлайн-картины приходится собирать информацию вручную. Это увеличивает вероятность ошибок и задержек.</p></div></div>
+
+  <footer class="footer">© 2026 OfflineChain · учебный проект о логистике и цепях поставок</footer>
+</body>
+</html>
